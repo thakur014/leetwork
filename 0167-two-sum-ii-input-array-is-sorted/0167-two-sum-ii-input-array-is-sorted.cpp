@@ -5,9 +5,10 @@ public:
         int i=0;
         int j=n-1;
         while(i<j){
-            int sum= a[i]+a[j];
+            int sum=a[i]+a[j];
             if(sum==target){
-                return {i+1,j+1};
+                return{i+1,j+1};
+                
             }
             else if(sum<target){
                 i++;
@@ -15,7 +16,9 @@ public:
             else{
                 j--;
             }
+          
         }
-        return {};
+
+    return{};
     }
 };
