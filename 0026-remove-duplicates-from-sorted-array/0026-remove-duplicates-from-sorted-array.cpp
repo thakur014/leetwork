@@ -4,18 +4,18 @@ public:
         int n=a.size();
         int i=0;
         int j=1;
-        int r=1;
+        int k=1;
         while(j<n){
             if(a[j]==a[j-1]){
-            j++;
-            continue;}
+                j++;
+                continue;
+            }
             a[i+1]=a[j];
-          
             i++;
             j++;
-            r++;
+            k++;
         }
-        return r;
+        return k;
         
     }
 };
